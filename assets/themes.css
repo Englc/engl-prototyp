@@ -1,0 +1,113 @@
+/* Drei Stile. Jeder Stil legt nur Farben, Schriften und Formen fest – der Aufbau bleibt davon unberührt.
+   Welche Fläche welchen Farbton bekommt (hell/dunkel/Akzent), steht pro Stil in site.js (THEMES). */
+
+/* Stil 1 – Blau · technisch */
+:root[data-stil="1"] {
+  --f-head: "Hanken Grotesk", system-ui, "Segoe UI", sans-serif;
+  --f-body: "Hanken Grotesk", system-ui, "Segoe UI", sans-serif;
+  --h1-size: clamp(36px, 5.2vw, 60px); --h2-size: clamp(30px, 3.6vw, 46px);
+  --h-light: 300; --h-bold: 700; --h3-weight: 700; --h-track: -.02em;
+  --c-bg: #fff; --c-surface: #eef6fc; --c-ink: #0a2540; --c-muted: #3d5670; --c-line: #d6e4f0;
+  --c-card: #fff; --c-card-line: #d6e4f0;
+  --c-kick: #e8457a; --c-ktext: #e8457a; --c-kbg: transparent;
+  --c-accent: #ff5c8a; --c-on-accent: #0a2540; --c-on-accent-2: #3b1626; --c-accent-line: rgba(10,37,64,.2);
+  --c-akbg: transparent; --c-aktext: #0a2540; --c-abtn: #0a2540; --c-abtn-ink: #fff;
+  --c-dark: #0a2540; --c-dark-2: #123459; --c-on-dark: #fff; --c-on-dark-2: #c4d9ec;
+  --c-hi: #8fd3ff; --c-dkbg: transparent; --c-dktext: #8fd3ff;
+  --c-focus: #2a8fd6; --c-ico-bg: #eef6fc; --c-ico: #0a2540;
+  --c-bar: #1d4775; --c-bar-ink: #dbe9f6;
+  --c-note: #eef6fc; --c-note-ink: #3d5670; --note-edge: 0;
+  --c-fact: #0a2540; --c-check: #ff5c8a; --c-form-btn: #ff5c8a; --c-form-btn-ink: #0a2540;
+  --bw: 1px; --r: 18px; --r-btn: 999px; --r-sm: 10px; --r-ico: 14px; --r-num: 50%; --r-dot: 50%; --kpad: 0;
+}
+
+/* Stil 2 – Hell · persönlich */
+:root[data-stil="2"] {
+  --f-head: "Sofia Sans Condensed", "Arial Narrow", sans-serif;
+  --f-body: "Instrument Sans", system-ui, "Segoe UI", sans-serif;
+  --h1-size: clamp(42px, 6vw, 72px); --h2-size: clamp(34px, 4.2vw, 54px);
+  --h-light: 800; --h-bold: 800; --h3-weight: 800; --h-track: -.01em;
+  --c-bg: #fff; --c-surface: #f4f2ef; --c-ink: #1f1e1d; --c-muted: #57534e; --c-line: #e2ded8;
+  --c-card: #fff; --c-card-line: #e2ded8;
+  --c-kick: #cf3a21; --c-ktext: #cf3a21; --c-kbg: transparent;
+  --c-accent: #cf3a21; --c-on-accent: #fff; --c-on-accent-2: #ffe9e4; --c-accent-line: rgba(255,255,255,.3);
+  --c-akbg: transparent; --c-aktext: #fff; --c-abtn: #1f1e1d; --c-abtn-ink: #fff;
+  --c-dark: #1f1e1d; --c-dark-2: #2b2a28; --c-on-dark: #fff; --c-on-dark-2: #d6d2cc;
+  --c-hi: #ff9a7d; --c-dkbg: transparent; --c-dktext: #ff9a7d;
+  --c-focus: #e5452b; --c-ico-bg: #f4f2ef; --c-ico: #e5452b;
+  --c-bar: #3a3835; --c-bar-ink: #f4f2ef;
+  --c-note: #f4f2ef; --c-note-ink: #57534e; --note-edge: 4px solid #e5452b;
+  --c-fact: #e5452b; --c-check: #e5452b; --c-form-btn: #cf3a21; --c-form-btn-ink: #fff;
+  --bw: 1px; --r: 6px; --r-btn: 6px; --r-sm: 4px; --r-ico: 6px; --r-num: 6px; --r-dot: 50%; --kpad: 0;
+}
+
+/* Stil 3 – Gelb · plakativ */
+:root[data-stil="3"] {
+  --f-head: "Archivo", system-ui, "Segoe UI", sans-serif;
+  --f-body: "Archivo", system-ui, "Segoe UI", sans-serif;
+  --h1-size: clamp(40px, 5vw, 66px); --h2-size: clamp(32px, 4.2vw, 54px);
+  --h-light: 900; --h-bold: 900; --h3-weight: 800; --h-track: -.025em; --h-stretch: 112%;
+  --c-bg: #fff; --c-surface: #f5f5f2; --c-ink: #111; --c-muted: #4a4a4a; --c-line: #dcdcd5;
+  --c-card: #fff; --c-card-line: #111;
+  --c-kick: #111; --c-ktext: #111; --c-kbg: #ffd400;
+  --c-accent: #ffd400; --c-on-accent: #111; --c-on-accent-2: #2b2b2b; --c-accent-line: rgba(0,0,0,.25);
+  --c-akbg: #111; --c-aktext: #ffd400; --c-abtn: #111; --c-abtn-ink: #ffd400;
+  --c-dark: #111; --c-dark-2: #1b1b1b; --c-on-dark: #fff; --c-on-dark-2: #cfcfcf;
+  --c-hi: #ffd400; --c-dkbg: #ffd400; --c-dktext: #111;
+  --c-focus: #111; --c-ico-bg: #ffd400; --c-ico: #111;
+  --c-bar: #2a2a2a; --c-bar-ink: #f0f0f0;
+  --c-note: #ffd400; --c-note-ink: #111; --note-edge: 0;
+  --c-fact: #ffd400; --c-check: #111; --c-form-btn: #111; --c-form-btn-ink: #ffd400;
+  --bw: 2px; --r: 0; --r-btn: 0; --r-sm: 0; --r-ico: 0; --r-num: 0; --r-dot: 0; --kpad: 2px 8px;
+}
+:root[data-stil="3"] .t-light .btn:not(.ghost), :root[data-stil="3"] .t-soft .btn:not(.ghost) { background: #111; color: #ffd400 }
+:root[data-stil="3"] .filters button[aria-pressed=true] { background: #111; color: #ffd400 }
+:root[data-stil="3"] .opt[aria-pressed=true]::before { background: #111; border-color: #111 }
+
+/* Stil 4 – Grün · natürlich */
+:root[data-stil="4"] {
+  --f-head: "Plus Jakarta Sans", system-ui, "Segoe UI", sans-serif;
+  --f-body: "Plus Jakarta Sans", system-ui, "Segoe UI", sans-serif;
+  --h1-size: clamp(36px, 5vw, 58px); --h2-size: clamp(30px, 3.6vw, 44px);
+  --h-light: 300; --h-bold: 800; --h3-weight: 700; --h-track: -.025em;
+  --c-bg: #f4efe4; --c-surface: #e9e1d0; --c-ink: #1f3a2a; --c-muted: #4f5e50; --c-line: #dcd2bf;
+  --c-card: #fbf8f1; --c-card-line: #dcd2bf;
+  --c-kick: #4f7a45; --c-ktext: #4a7340; --c-kbg: transparent;
+  --c-accent: #cfe36b; --c-on-accent: #1f3a2a; --c-on-accent-2: #34502a; --c-accent-line: rgba(31,58,42,.2);
+  --c-akbg: transparent; --c-aktext: #1f3a2a; --c-abtn: #1f3a2a; --c-abtn-ink: #f4efe4;
+  --c-dark: #1f3a2a; --c-dark-2: #2c4f39; --c-on-dark: #f4efe4; --c-on-dark-2: #c9d6c3;
+  --c-hi: #cfe36b; --c-dkbg: transparent; --c-dktext: #cfe36b;
+  --c-focus: #4f7a45; --c-ico-bg: #e9e1d0; --c-ico: #1f3a2a;
+  --c-bar: #34573f; --c-bar-ink: #eef2e6;
+  --c-note: #e9e1d0; --c-note-ink: #4f5e50; --note-edge: 0;
+  --c-fact: #4f7a45; --c-check: #1f3a2a; --c-form-btn: #1f3a2a; --c-form-btn-ink: #f4efe4;
+  --bw: 1px; --r: 16px; --r-btn: 999px; --r-sm: 8px; --r-ico: 50%; --r-num: 50%; --r-dot: 50%; --kpad: 0;
+}
+:root[data-stil="4"] .t-light .btn:not(.ghost), :root[data-stil="4"] .t-soft .btn:not(.ghost) { background: #1f3a2a; color: #f4efe4 }
+:root[data-stil="4"] .filters button[aria-pressed=true] { background: #1f3a2a; color: #f4efe4 }
+
+/* Stil 5 – Pastell · leicht */
+:root[data-stil="5"] {
+  --f-head: "Figtree", system-ui, "Segoe UI", sans-serif;
+  --f-body: "Figtree", system-ui, "Segoe UI", sans-serif;
+  --h1-size: clamp(38px, 5vw, 60px); --h2-size: clamp(30px, 3.6vw, 44px);
+  --h-light: 600; --h-bold: 800; --h3-weight: 700; --h-track: -.025em;
+  --c-bg: #ffffff; --c-surface: #f7f5fc; --c-ink: #23263a; --c-muted: #5d6175; --c-line: #e7e5ef;
+  --c-card: #ffffff; --c-card-line: #e7e5ef;
+  --c-kick: #6b5bd6; --c-ktext: #5f4fcf; --c-kbg: transparent;
+  --c-accent: #23263a; --c-on-accent: #fff; --c-on-accent-2: #d9dbe6; --c-accent-line: rgba(255,255,255,.2);
+  --c-akbg: transparent; --c-aktext: #fff; --c-abtn: #fff; --c-abtn-ink: #23263a;
+  --c-dark: #ece8fb; --c-dark-2: #dff3ea; --c-on-dark: #23263a; --c-on-dark-2: #4f536a;
+  --c-hi: #5f4fcf; --c-dkbg: transparent; --c-dktext: #5f4fcf;
+  --c-focus: #6b5bd6; --c-ico-bg: #fde7dc; --c-ico: #23263a;
+  --c-bar: #ffffff; --c-bar-ink: #23263a;
+  --c-note: #fdeee6; --c-note-ink: #5a4a42; --note-edge: 0;
+  --c-fact: #b9aef0; --c-check: #6b5bd6; --c-form-btn: #23263a; --c-form-btn-ink: #fff;
+  --bw: 1px; --r: 22px; --r-btn: 999px; --r-sm: 12px; --r-ico: 14px; --r-num: 50%; --r-dot: 50%; --kpad: 0;
+}
+:root[data-stil="5"] .t-dark, :root[data-stil="5"] .t-dark2 { --line: rgba(35,38,58,.12); --card: rgba(255,255,255,.7) }
+:root[data-stil="5"] .filters button[aria-pressed=true] { background: #23263a; color: #fff; border-color: #23263a }
+:root[data-stil="5"] .sol .ico:nth-child(1) { background: #fde7dc }
+:root[data-stil="5"] .sol[data-c="t"] .ico { background: #dff3ea }
+:root[data-stil="5"] .sol[data-c="f"] .ico { background: #ece8fb }
+:root[data-stil="5"] .sol.open .ico { background: #23263a; color: #fff }

@@ -1,0 +1,8 @@
+# Lokale Werkzeug-Einstellungen
+.claude/
+
+# System- und Editordateien
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.zip
